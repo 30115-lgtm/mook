@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | ภัทรวรัญ จันทนาม</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif} :focus-visible{outline:3px solid #a78bfa;outline-offset:2px}</style>
+</head>
+<body class="bg-violet-50 text-slate-700 min-h-screen flex flex-col">
+<!-- NAVBAR (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-violet-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-violet-700 text-lg">ภัทรวรัญ <span class="text-slate-400 font-light">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium bg-violet-200 text-violet-800">หน้าแรก</a><a href="about.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-violet-100">เกี่ยวกับฉัน</a><a href="projects.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-violet-100">ผลงาน</a><a href="activities.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-violet-100">กิจกรรม</a><a href="contact.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-violet-100">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-violet-100" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 space-y-1"><a href="index.html" class="block px-4 py-2 rounded-lg bg-violet-200 text-violet-800 font-medium">หน้าแรก</a><a href="about.html" class="block px-4 py-2 rounded-lg text-slate-600">เกี่ยวกับฉัน</a><a href="projects.html" class="block px-4 py-2 rounded-lg text-slate-600">ผลงาน</a><a href="activities.html" class="block px-4 py-2 rounded-lg text-slate-600">กิจกรรม</a><a href="contact.html" class="block px-4 py-2 rounded-lg text-slate-600">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<!-- HERO -->
+<section class="bg-gradient-to-br from-violet-200 via-violet-100 to-fuchsia-100">
+  <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-violet-700 font-medium">Student Portfolio · TCAS รอบที่ 1</p>
+      <h1 class="mt-3 text-4xl md:text-5xl font-bold text-violet-900 leading-tight">สวัสดีค่ะ ฉันชื่อ<br>นางสาวภัทรวรัญ จันทนาม</h1>
+      <p class="mt-4 text-lg">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="mt-1 text-lg">เป้าหมาย: <strong>คณะวิทยาศาสตร์ สาขาวิทยาการข้อมูล</strong> (ตัวอย่าง — แก้ไขได้)</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="projects.html" class="px-6 py-3 rounded-full bg-violet-600 text-white font-medium hover:bg-violet-700">ดูผลงานของฉัน</a>
+        <a href="contact.html" class="px-6 py-3 rounded-full bg-white text-violet-700 font-medium border border-violet-300 hover:bg-violet-50">ติดต่อฉัน</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+<img src=" images/mook-1.jpg" alt="รูปโปรไฟล์นักเรียน" loading="lazy" class="w-72 h-72 md:w-96 md:h-96 rounded-3xl object-cover aspect-square shadow-xl border-4 border-white">
+    </div>
+  </div>
+</section>
+<!-- HIGHLIGHT 3 ชิ้น -->
+<section class="max-w-6xl mx-auto px-4 mt-14">
+  <h2 class="text-2xl font-semibold text-violet-900">ผลงานเด่น</h2>
+  <div class="mt-6 grid md:grid-cols-3 gap-6">
+    <a href="projects.html" class="block bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 1: images/highlight1.jpg -->
+<img src="images/mook-4.jpg" alt="โครงงานวิทยาศาสตร์: สารสกัดจากเปลือกส้มโอกำจัดลูกน้ำยุงลาย" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5"><span class="text-xs text-violet-600 bg-violet-100 px-2 py-1 rounded-full">วิทยาศาสตร์</span><h3 class="mt-3 font-semibold text-violet-900">โครงงานวิทยาศาสตร์: สารสกัดจากเปลือกส้มโอกำจัดลูกน้ำยุงลาย</h3></div>
+    </a>
+    <a href="projects.html" class="block bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 2: images/highlight2.jpg -->
+<img src="images/mook-5.jpg" alt="วิเคราะห์ข้อมูลฝุ่น PM2.5 ในกรุงเทพฯ" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5"><span class="text-xs text-violet-600 bg-violet-100 px-2 py-1 rounded-full">วิชาการ</span><h3 class="mt-3 font-semibold text-violet-900">วิเคราะห์ข้อมูลฝุ่น PM2.5 ในกรุงเทพฯ</h3></div>
+    </a>
+    <a href="projects.html" class="block bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 3: images/highlight3.jpg -->
+<img src="images/mook-2.jpg" alt="โครงการจิตอาสาสอนน้องอ่านหนังสือ" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5"><span class="text-xs text-violet-600 bg-violet-100 px-2 py-1 rounded-full">กิจกรรม</span><h3 class="mt-3 font-semibold text-violet-900">โครงการจิตอาสาสอนน้องอ่านหนังสือ</h3></div>
+    </a>
+  </div>
+</section>
+</main>
+<!-- FOOTER (เหมือนกันทุกหน้า) -->
+<footer class="bg-violet-100 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row justify-between gap-3 text-sm text-violet-900">
+    <p>© 2026 นางสาวภัทรวรัญ จันทนาม · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Portfolio สำหรับยื่น TCAS รอบที่ 1</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+// รูปที่โหลดไม่ได้ จะแสดงพื้นหลังสีม่วงแทนรูปแตก
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{i.onerror=null;i.src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='100%25' height='100%25' fill='%23ddd6fe'/%3E%3C/svg%3E"}));
+</script>
+</body>
+</html>
